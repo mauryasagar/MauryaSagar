@@ -7,7 +7,7 @@
 <p align="center"><i>I'm drawn to how things work — from open source contributions to the system level. I build, analyse, automate, and explore across whatever problem interests me most.</i></p>
 
 
-<!-- <h3 align="left">What I work with</h3>
+<h3 align="left">What I work with</h3>
 
 ---
 
@@ -17,11 +17,12 @@ Leveraging AI as a coding partner
 Writing code that solves actual problems  
 Building small tools that make repetitive things easier
 
-</p> -->
+</p>
 
 ## What I'm building
 
 **[OpenFounders.in](https://openfounders.in)** is a platform where founders share what they're making and others learn from their experiences.
+
 <br>
 
 <div align="center">
