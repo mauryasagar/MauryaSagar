@@ -13,9 +13,9 @@
 
 <p align="left">
 
-Leveraging AI as a coding partner  
-Writing code that solves actual problems  
-Building small tools that make repetitive things easier
+- Leveraging AI as a coding partner  
+- Writing code that solves actual problems  
+- Building small tools that make repetitive things easier
 
 </p>
 
