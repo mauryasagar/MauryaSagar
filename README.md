@@ -6,9 +6,10 @@
 
 <p align="center"><i>I'm drawn to how things work — from open source contributions to the system level. I build, analyse, automate, and explore across whatever problem interests me most.</i></p>
 
-##
 
 <h3 align="left">What I work with</h3>
+
+---
 
 <p align="left">
 
@@ -18,11 +19,14 @@
 
 </p>
 
-#
+## What I'm building
+
+**[OpenFounders.in](https://openfounders.in)** is a platform where founders share what they're making and others learn from their experiences.
+<br>
 
 <div align="center">
 
-[_**LinkedIn**_](https://www.linkedin.com/in/mauryasagar/) &emsp;![·](pulse.svg)&emsp; [_**Dev.to**_](https://dev.to/mauryasagar/) &emsp;![·](pulse.svg)&emsp; [_**Portfolio**_](https://mauryasagar.github.io/portfolio/)
+[_**LinkedIn**_](https://www.linkedin.com/in/mauryasagar/) &emsp;![·](pulse.svg)&emsp; [_**Dev.to**_](https://dev.to/mauryasagar/) &emsp;![·](pulse.svg)&emsp; [_**Portfolio**_](https://mauryasagar.github.io/portfolio/)  
 
 <img src="dots.svg" alt="" width="106">
 
