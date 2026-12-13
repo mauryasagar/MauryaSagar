@@ -9,4 +9,24 @@
 <text class="nm" x="210" y="46" text-anchor="middle"><tspan class="gh">_</tspan>Sagar Maurya<tspan class="cr">_</tspan></text>
 </svg> -->
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -3 88 13" width="374" height="55" shape-rendering="crispEdges"><style>.n{fill:#000}.c{fill:#0969da;animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media(prefers-color-scheme:dark){.n{fill:#fff}.c{fill:#4493f8}}</style><path class="n" d="M1 0h4v1h-4zM7 0h3v1h-3zM13 0h3v1h-3zM19 0h3v1h-3zM24 0h4v1h-4zM33 0h1v1h-1zM37 0h1v1h-1zM40 0h3v1h-3zM45 0h1v1h-1zM49 0h1v1h-1zM51 0h4v1h-4zM57 0h1v1h-1zM61 0h1v1h-1zM64 0h3v1h-3zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM22 1h1v1h-1zM24 1h1v1h-1zM28 1h1v1h-1zM33 1h2v1h-2zM36 1h2v1h-2zM39 1h1v1h-1zM43 1h1v1h-1zM45 1h1v1h-1zM49 1h1v1h-1zM51 1h1v1h-1zM55 1h1v1h-1zM57 1h1v1h-1zM61 1h1v1h-1zM63 1h1v1h-1zM67 1h1v1h-1zM0 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM28 2h1v1h-1zM33 2h1v1h-1zM35 2h1v1h-1zM37 2h1v1h-1zM39 2h1v1h-1zM43 2h1v1h-1zM45 2h1v1h-1zM49 2h1v1h-1zM51 2h1v1h-1zM55 2h1v1h-1zM58 2h1v1h-1zM60 2h1v1h-1zM63 2h1v1h-1zM67 2h1v1h-1zM1 3h3v1h-3zM6 3h5v1h-5zM12 3h1v1h-1zM14 3h3v1h-3zM18 3h5v1h-5zM24 3h4v1h-4zM33 3h1v1h-1zM35 3h1v1h-1zM37 3h1v1h-1zM39 3h5v1h-5zM45 3h1v1h-1zM49 3h1v1h-1zM51 3h4v1h-4zM59 3h1v1h-1zM63 3h5v1h-5zM4 4h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM33 4h1v1h-1zM37 4h1v1h-1zM39 4h1v1h-1zM43 4h1v1h-1zM45 4h1v1h-1zM49 4h1v1h-1zM51 4h1v1h-1zM53 4h1v1h-1zM59 4h1v1h-1zM63 4h1v1h-1zM67 4h1v1h-1zM4 5h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM33 5h1v1h-1zM37 5h1v1h-1zM39 5h1v1h-1zM43 5h1v1h-1zM45 5h1v1h-1zM49 5h1v1h-1zM51 5h1v1h-1zM54 5h1v1h-1zM59 5h1v1h-1zM63 5h1v1h-1zM67 5h1v1h-1zM0 6h4v1h-4zM6 6h1v1h-1zM10 6h1v1h-1zM13 6h3v1h-3zM18 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM28 6h1v1h-1zM33 6h1v1h-1zM37 6h1v1h-1zM39 6h1v1h-1zM43 6h1v1h-1zM46 6h3v1h-3zM51 6h1v1h-1zM55 6h1v1h-1zM59 6h1v1h-1zM63 6h1v1h-1zM67 6h1v1h-1z"/><path class="c" shape-rendering="geometricPrecision" d="M69.5 7.1h4.2v.7h-4.2z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -3 88 13" width="374" height="55" shape-rendering="crispEdges">
+  <style>
+    .n { fill: #000; }
+    .c { fill: #0969da; animation: b 1s steps(1) infinite; }
+    @keyframes b { 50% { opacity: 0; } }
+    @media (prefers-color-scheme: dark) {
+      .n { fill: #fff; }
+      .c { fill: #4493f8; }
+    }
+  </style>
+  <path class="n" d="
+      M1 0h4v1h-4zM7 0h3v1h-3zM13 0h3v1h-3zM19 0h3v1h-3zM24 0h4v1h-4zM33 0h1v1h-1zM37 0h1v1h-1zM40 0h3v1h-3zM45 0h1v1h-1zM49 0h1v1h-1zM51 0h4v1h-4zM57 0h1v1h-1zM61 0h1v1h-1zM64 0h3v1h-3z
+      M0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM22 1h1v1h-1zM24 1h1v1h-1zM28 1h1v1h-1zM33 1h2v1h-2zM36 1h2v1h-2zM39 1h1v1h-1zM43 1h1v1h-1zM45 1h1v1h-1zM49 1h1v1h-1zM51 1h1v1h-1zM55 1h1v1h-1zM57 1h1v1h-1zM61 1h1v1h-1zM63 1h1v1h-1zM67 1h1v1h-1z
+      M0 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM28 2h1v1h-1zM33 2h1v1h-1zM35 2h1v1h-1zM37 2h1v1h-1zM39 2h1v1h-1zM43 2h1v1h-1zM45 2h1v1h-1zM49 2h1v1h-1zM51 2h1v1h-1zM55 2h1v1h-1zM58 2h1v1h-1zM60 2h1v1h-1zM63 2h1v1h-1zM67 2h1v1h-1z
+      M1 3h3v1h-3zM6 3h5v1h-5zM12 3h1v1h-1zM14 3h3v1h-3zM18 3h5v1h-5zM24 3h4v1h-4zM33 3h1v1h-1zM35 3h1v1h-1zM37 3h1v1h-1zM39 3h5v1h-5zM45 3h1v1h-1zM49 3h1v1h-1zM51 3h4v1h-4zM59 3h1v1h-1zM63 3h5v1h-5z
+      M4 4h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM33 4h1v1h-1zM37 4h1v1h-1zM39 4h1v1h-1zM43 4h1v1h-1zM45 4h1v1h-1zM49 4h1v1h-1zM51 4h1v1h-1zM53 4h1v1h-1zM59 4h1v1h-1zM63 4h1v1h-1zM67 4h1v1h-1z
+      M4 5h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM33 5h1v1h-1zM37 5h1v1h-1zM39 5h1v1h-1zM43 5h1v1h-1zM45 5h1v1h-1zM49 5h1v1h-1zM51 5h1v1h-1zM54 5h1v1h-1zM59 5h1v1h-1zM63 5h1v1h-1zM67 5h1v1h-1z
+      M0 6h4v1h-4zM6 6h1v1h-1zM10 6h1v1h-1zM13 6h3v1h-3zM18 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM28 6h1v1h-1zM33 6h1v1h-1zM37 6h1v1h-1zM39 6h1v1h-1zM43 6h1v1h-1zM46 6h3v1h-3zM51 6h1v1h-1zM55 6h1v1h-1zM59 6h1v1h-1zM63 6h1v1h-1zM67 6h1v1h-1z
+  "/>
+  <path class="c" shape-rendering="geometricPrecision" d="M69.5 7.1h4.2v.7h-4.2z"/>
+</svg>
