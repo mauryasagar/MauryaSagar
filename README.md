@@ -7,17 +7,17 @@
 <p align="center"><i>I'm drawn to how things work — from open source contributions to the system level. I build, analyse, automate, and explore across whatever problem interests me most.</i></p>
 
 
-<h3 align="left">What I work with</h3>
+<!-- <h3 align="left">What I work with</h3>
 
 ---
 
 <p align="left">
 
-> Leveraging AI as a coding partner  
-> Writing code that solves actual problems  
-> Building small tools that make repetitive things easier
+Leveraging AI as a coding partner  
+Writing code that solves actual problems  
+Building small tools that make repetitive things easier
 
-</p>
+</p> -->
 
 ## What I'm building
 
@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[_**LinkedIn**_](https://www.linkedin.com/in/mauryasagar/) &emsp;![·](pulse.svg)&emsp; [_**Dev.to**_](https://dev.to/mauryasagar/) &emsp;![·](pulse.svg)&emsp; [_**Portfolio**_](https://mauryasagar.github.io/portfolio/)  
+[_**LinkedIn**_](https://www.linkedin.com/in/mauryasagar/) &emsp;&emsp; [_**Dev.to**_](https://dev.to/mauryasagar/) &emsp;&emsp; [_**Portfolio**_](https://mauryasagar.github.io/portfolio/)  
 
 <img src="dots.svg" alt="" width="106">
 
