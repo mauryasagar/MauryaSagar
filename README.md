@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" alt="Sagar Maurya" width="420">
+<img src="header.svg" alt="Sagar Maurya" width="320">
 
 </div>
 
