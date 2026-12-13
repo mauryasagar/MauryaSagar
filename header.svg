@@ -1,3 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="64" viewBox="0 0 420 64">
+<style>
+.nm{font:600 36px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+.gh{fill-opacity:0}
+.cr{fill:#0969da;animation:bk 1s steps(1) infinite}
+@keyframes bk{50%{opacity:0}}
+@media (prefers-color-scheme: dark){.nm{fill:#e6edf3}.cr{fill:#4493f8}}
+</style>
+<text class="nm" x="210" y="46" text-anchor="middle"><tspan class="gh">_</tspan>Sagar Maurya<tspan class="cr">_</tspan></text>
+</svg>
+
 <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -3 88 13" width="374" height="55" shape-rendering="crispEdges">
   <style>
     .n { fill: #000; }
@@ -19,15 +30,3 @@
   "/>
   <path class="c" shape-rendering="geometricPrecision" d="M69.5 7.1h4.2v.7h-4.2z"/>
 </svg> -->
-
-
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="64" viewBox="0 0 420 64">
-<style>
-.nm{font:600 36px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
-.gh{fill-opacity:0}
-.cr{fill:#0969da;animation:bk 1s steps(1) infinite}
-@keyframes bk{50%{opacity:0}}
-@media (prefers-color-scheme: dark){.nm{fill:#e6edf3}.cr{fill:#4493f8}}
-</style>
-<text class="nm" x="210" y="46" text-anchor="middle"><tspan class="gh">_</tspan>Sagar Maurya<tspan class="cr">_</tspan></text>
-</svg>
