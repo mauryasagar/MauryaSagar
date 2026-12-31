@@ -19,7 +19,7 @@
 
 ## What I'm building
 
-**[OpenFounders.in](https://openfounders.in)** is a community for student builders, hackathon makers, and first-time founders to share their projects, lessons, and connect with builders from their college.
+**[OpenFounders.in](https://openfounders.in)** is a community for student builders, hackathon makers, and first-time founders to share their projects, learn from each other, and compete on college leaderboards.
 
 <br>
 
