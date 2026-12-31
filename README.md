@@ -17,9 +17,9 @@
 
 </p>
 
-<!-- ## What I'm building
+## What I'm building
 
-**[OpenFounders.in](https://openfounders.in)** is a platform where founders share what they're making and others learn from their experiences. -->
+**[OpenFounders.in](https://openfounders.in)** is a community for student builders, hackathon makers, and first-time founders to share their projects, lessons, and connect with builders from their college.
 
 <br>
 
